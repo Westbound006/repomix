@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795979068895,
+  "lastUpdate": 1797484243824,
   "repoUrl": "https://github.com/Westbound006/repomix",
   "entries": {
     "Repomix Performance": [
@@ -225,6 +225,44 @@ window.BENCHMARK_DATA = {
             "range": "±18",
             "unit": "ms",
             "extra": "Median of 20 runs\nQ1: 936ms, Q3: 954ms\nAll times: 924, 925, 930, 931, 934, 936, 936, 937, 939, 942, 943, 948, 948, 948, 950, 954, 956, 958, 959, 977ms"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "koukun0120@gmail.com",
+            "name": "Kazuki Yamada",
+            "username": "yamadashy"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "5db029fae127c52cd43a4018858fd58d2d69e3f3",
+          "message": "Merge pull request #2134 from yamadashy/fix/website-zip-extraction-limits\n\nfix(website): Enforce ZIP extraction limits while decompressing",
+          "timestamp": "2026-12-17T01:01:24+09:00",
+          "tree_id": "5f9048aebcbd89216b01cb851be6244de8af98d5",
+          "url": "https://github.com/Westbound006/repomix/commit/5db029fae127c52cd43a4018858fd58d2d69e3f3"
+        },
+        "date": 1797484243183,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Repomix Pack (Linux)",
+            "value": 468,
+            "range": "±7",
+            "unit": "ms",
+            "extra": "Median of 20 runs\nQ1: 465ms, Q3: 472ms\nAll times: 459, 461, 462, 462, 463, 465, 465, 467, 467, 467, 468, 468, 469, 469, 471, 472, 473, 475, 476, 477ms"
+          },
+          {
+            "name": "Repomix Pack (Windows)",
+            "value": 692,
+            "range": "±22",
+            "unit": "ms",
+            "extra": "Median of 20 runs\nQ1: 684ms, Q3: 706ms\nAll times: 669, 674, 675, 677, 682, 684, 685, 686, 690, 691, 692, 692, 693, 694, 694, 706, 711, 715, 716, 728ms"
           }
         ]
       }
